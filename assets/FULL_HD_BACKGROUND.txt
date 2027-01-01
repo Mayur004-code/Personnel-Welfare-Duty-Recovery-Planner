@@ -1,0 +1,26 @@
+Login/setup background: himalayan_background_full_hd.jpg
+Verified output: 1920 x 1080 pixels, 16:9, RGB JPEG, quality 96, no stretching.
+The original himalayan_background.jpg is preserved; dashboard uses that original.
+The finalized logo is unchanged.
+
+Method: existing scene enhanced using built-in image_gen. Returned enhanced image
+was 1672 x 941 pixels, then exported with Lanczos resampling to exactly 1920 x 1080.
+This is an enhanced/resized Full HD asset, not a claim of native 4K generation.
+Enhanced master retained in ../full_hd_background_fallback_20261124_134821/.
+
+Built-in tool prompt:
+Use case: lighting-weather / identity-preserve resolution enhancement. Edit target:
+the attached Himalayan dawn background photograph. Create a high-resolution 3840 x
+2160 pixel (4K, 16:9 landscape) master of THIS SAME scene suitable for a sharp
+1920 x 1080 Full HD desktop login background. Preserve the exact visual composition,
+three generic uniformed personnel seen from behind at the far right, same mountains
+and ridgeline, same dawn light, same olive and gold palette, same quiet mood, and
+dark negative space on left. Do not invent a new scene, do not change the number,
+posture, identity or placement of the personnel. Recover fine natural mountain,
+rock, grass and fabric detail without oversharpening. To adapt the wider input to
+16:9, extend sky and lower foreground naturally; do not stretch or crop out the
+three personnel. Output actual 3840x2160 pixels, at least 1920x1080 actual pixel
+dimensions. No logo, no text, no UI, no watermark, no new objects, no added insignia
+or weapons.
+
+No EXE has been rebuilt for this source-only change.

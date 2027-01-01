@@ -1,0 +1,31 @@
+army_welfare_logo.png
+  Exact user-supplied "Personnel Welfare & Duty Recovery Emblem.png"; unchanged copy.
+  SHA-256 ba6127087d635ab54e7437a7ac746b955a82104d13d9674eb9d997cb192b055f
+  Ownership/rights remain with its supplier. No official affiliation is implied.
+
+army_welfare_48/96/192/384.png and army_welfare.ico
+  Contained, proportion-preserving size derivatives of the supplied logo only.
+  ICO frames: 16, 32, 48, 64, 128, 256. Transparent padding where needed.
+  Regenerate with: python tools/prepare_branding_assets.py
+  Original old app_icon.ico is retained as a fallback asset.
+
+himalayan_background_full_hd.jpg
+  Current login/setup asset: exactly 1920 x 1080 pixels (16:9).
+  AI-enhanced scene, then Lanczos-resized to Full HD; not native 4K output.
+  Full method and prompt: FULL_HD_BACKGROUND.txt.
+
+himalayan_background.jpg
+  Original AI-generated scenic background, built-in image_gen, 24 November 2026.
+  Generic fictional personnel; no real unit, official deployment, insignia or logo.
+  Optimized JPEG from generated PNG. No online resource is needed at runtime.
+  Prompt: Use case: photorealistic-natural. Asset type: original local background
+  photograph for login panel and compact dashboard banner of an academic personnel
+  welfare desktop application. Primary request: panoramic Himalayan mountain
+  landscape at quiet dawn, snow peaks, distant three generic uniformed personnel
+  seen from behind on a ridge, small in scene at far right. Deep muted olive green
+  foreground, warm subtle golden dawn, restrained and professional, calm support
+  and recovery mood. Wide landscape composition with generous unobstructed dark
+  atmospheric space at left and centre for overlaid application text. No text,
+  no insignia, no flags, no emblems, no logos, no weapons in focus, no combat.
+  Original editorial-style scenic image, not a depiction of a real unit or
+  official deployment.
