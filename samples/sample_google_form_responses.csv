@@ -1,0 +1,13 @@
+Timestamp,Personnel ID,How was your sleep quality?,How much fatigue are you experiencing?,How would you rate your current stress level?,How would you rate your energy level?,How is your overall wellbeing today?,Comments (optional)
+2026-01-12 18:05:22,P-1001,4,2,2,4,4,
+2026-01-12 18:41:09,P-1002,2,5,4,2,2,Long shift this week
+2026-01-13 19:02:47,P-1003,5,1,1,5,5,
+2026-01-13 19:15:33,P-1004,3 - Average,3 - Moderate,3 - Moderate,3 - Moderate,3 - Average,Labelled answers also import
+2026-01-14 20:10:05,P-1005,4,2,3,4,4,
+2026-01-14 20:10:05,P-1005,4,2,3,4,4,Exact repeat of the row above: counted as a duplicate
+2026-01-15 18:22:00,P-1006,2,4,4,2,3,
+2026-01-15 21:30:00,P-1006,2,4,4,2,3,Second response that day: flagged as a possible duplicate
+2026-01-16 18:00:00,P-9999,4,2,2,4,4,Rejected: this Personnel ID is not registered
+2026-01-16 18:30:00,P-1007,9,2,2,4,4,Rejected: 9 is not a valid rating
+not-a-date,P-1008,4,2,2,4,4,Rejected: the timestamp is not valid
+2026-01-17 18:45:00,P-1009,4,2,2,4,4,At 28.6139 77.2090
